@@ -1,0 +1,16 @@
+# Folder System / Cache 
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+
+# Data Mentah 
+Analisis_emosi_lengkap.csv
+bertopic_output.csv
+topic_info.csv
+topics_with_sentiment.csv
+
+# Script Helper 
+convert.py
+fix_data.py
+process_sentiment.py
