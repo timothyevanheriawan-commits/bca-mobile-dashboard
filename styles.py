@@ -354,5 +354,129 @@ def apply_custom_css():
         .custom-footer b {{
             color: #005E9C; /* Biru BCA */
         }}
+
+        .metric-card {{
+    padding: 1.25rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}}
+
+        /* ========================================
+           STYLE: REVIEW CARDS (Tab 4)
+           ======================================== */
+        .review-header {{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+        }}
+        
+        .review-count {{
+            color: {COLORS["text_secondary"]};
+            font-size: 14px;
+        }}
+        
+        .review-count b {{
+            color: {COLORS["text_primary"]};
+        }}
+        
+        .review-badge {{
+            background: rgba(0, 94, 156, 0.2);
+            color: {COLORS["accent"]};
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 500;
+        }}
+        
+        .review-card {{
+            background: {COLORS["card_bg"]};
+            border: 1px solid {COLORS["card_border"]};
+            border-radius: 8px;
+            padding: 16px 20px;
+            margin-bottom: 12px;
+            transition: all 0.2s ease;
+        }}
+        
+        .review-card:hover {{
+            border-color: {COLORS["primary"]};
+            transform: translateX(4px);
+        }}
+        
+        .review-card.negative {{
+            border-left: 4px solid {COLORS["danger"]};
+        }}
+        
+        .review-card.positive {{
+            border-left: 4px solid {COLORS["success"]};
+        }}
+        
+        .review-card.neutral {{
+            border-left: 4px solid {COLORS["warning"]};
+        }}
+        
+        .review-meta {{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }}
+        
+        .review-date {{
+            color: {COLORS["text_muted"]};
+            font-size: 12px;
+            font-weight: 500;
+        }}
+        
+        .sentiment-badge {{
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }}
+        
+        .sentiment-badge.negative {{
+            background: rgba(168, 50, 50, 0.15);
+            color: #FF7B72;
+        }}
+        
+        .sentiment-badge.positive {{
+            background: rgba(27, 127, 78, 0.15);
+            color: #7EE2A8;
+        }}
+        
+        .sentiment-badge.neutral {{
+            background: rgba(184, 134, 11, 0.15);
+            color: #D4A84B;
+        }}
+        
+        .review-text {{
+            color: #E6EDF3;
+            font-size: 14px;
+            line-height: 1.6;
+            font-style: italic;
+        }}
+        
+        .review-empty {{
+            background: rgba(0, 94, 156, 0.1);
+            border: 1px solid {COLORS["card_border"]};
+            border-left: 4px solid {COLORS["primary"]};
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            color: {COLORS["text_secondary"]};
+        }}
+        
+        .review-warning {{
+            background: rgba(184, 134, 11, 0.1);
+            border: 1px solid {COLORS["card_border"]};
+            border-left: 4px solid {COLORS["warning"]};
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            color: #D4A84B;
+        }}
     </style>
     """, unsafe_allow_html=True)

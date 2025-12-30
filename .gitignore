@@ -14,3 +14,5 @@ topics_with_sentiment.csv
 convert.py
 fix_data.py
 process_sentiment.py
+extract_topics.py
+review_explorer.py
